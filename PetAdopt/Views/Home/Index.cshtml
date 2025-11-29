@@ -1,0 +1,101 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<style>
+    /* Background gradient */
+    .hero-section {
+        background: linear-gradient(to bottom, #faf4ef, #f6eee6);
+        padding: 120px 20px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        font-family: "Playfair Display", serif;
+    }
+
+    /* Pet silhouettes */
+    .hero-section::before {
+        content: "";
+        background: url('/images/pet-illustration.png') no-repeat center;
+        background-size: 550px;
+        opacity: 0.25;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 650px;
+        height: 650px;
+        pointer-events: none;
+    }
+
+    .hero-title {
+        font-size: 4rem;
+        font-weight: 700;
+        color: #333;
+        position: relative;
+        z-index: 2;
+    }
+
+    .hero-subtitle {
+        font-size: 1.4rem;
+        max-width: 700px;
+        margin: 20px auto;
+        color: #555;
+        position: relative;
+        z-index: 2;
+        font-family: "Inter", sans-serif;
+    }
+
+    .hero-buttons {
+        margin-top: 35px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .btn-main {
+        padding: 15px 35px;
+        border: none;
+        border-radius: 40px;
+        background-color: #e8c8ce;
+        font-size: 1.1rem;
+        color: #333;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-main:hover {
+        background-color: #d9b8bf;
+    }
+
+    .btn-outline {
+        padding: 15px 35px;
+        border-radius: 40px;
+        border: 2px solid #ccc;
+        background: white;
+        font-size: 1.1rem;
+        color: #333;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-outline:hover {
+        border-color: #999;
+    }
+</style>
+
+<div class="hero-section">
+    <h1 class="hero-title">Find Your Perfect <br> Companion</h1>
+
+    <p class="hero-subtitle">
+        Discover elegant pet adoption for dogs, cats, birds, and rabbits.
+        Each one waiting to bring joy to your home.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="/Pets" class="btn-main">Browse Available Pets</a>
+        <a href="/Home/About" class="btn-outline">Learn More</a>
+    </div>
+</div>
